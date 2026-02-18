@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": "2fa91e84-040a-422d-95ac-bce1d7334361",
+      "name": "Default Admin",
+      "email": "admin@example.com",
+      "passwordHash": "$2b$10$utix9we6sW3c26aMkARu6.hr/jE18OrguipRNGqP7cLfyrNvb2ltu",
+      "role": "admin",
+      "preferences": {
+        "sms": true,
+        "voice": false,
+        "web": true
+      }
+    }
+  ],
+  "timetables": [],
+  "notifications": [],
+  "activityLogs": [
+    {
+      "id": "aa27dea7-4f95-4078-8c3f-3eae267b017f",
+      "userId": "2fa91e84-040a-422d-95ac-bce1d7334361",
+      "type": "login",
+      "details": "User logged in",
+      "timestamp": "2026-02-18T17:21:03.942Z"
+    },
+    {
+      "id": "920b8865-7f92-431b-b72a-39a58d2eaffb",
+      "userId": "2fa91e84-040a-422d-95ac-bce1d7334361",
+      "type": "logout",
+      "details": "User logged out",
+      "timestamp": "2026-02-18T17:21:31.552Z"
+    }
+  ],
+  "events": []
+}
